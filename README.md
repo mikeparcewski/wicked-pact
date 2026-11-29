@@ -70,6 +70,10 @@ The check is advisory. Report its outcome; it does not block anything.
 python3 -m unittest discover -s tests
 ```
 
+## Releases
+
+Every push to main runs the tests on ubuntu, macos and windows. If `VERSION` names a version with no GitHub release yet, the release workflow then publishes `v<VERSION>` at that commit (or at the existing `v<VERSION>` tag, if one was made by hand), with that version's `CHANGELOG.md` section as the notes. To release, bump `VERSION` and add the section in the same pull request.
+
 ## License
 
 MIT
